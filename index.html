@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Hocaya Sor — Gizlilik Politikası</title>
+<style>
+  :root {
+    --bg: #f4f2ec;
+    --card: #ffffff;
+    --text: #23282e;
+    --muted: #5c6570;
+    --gold: #b8963f;
+    --green: #12281e;
+    --border: #e4e0d6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header {
+    border-bottom: 3px solid var(--gold);
+    padding-bottom: 18px;
+    margin-bottom: 8px;
+  }
+  h1 { color: var(--green); font-size: 1.9rem; margin: 0 0 4px; line-height: 1.2; }
+  .meta { color: var(--muted); font-size: 0.95rem; margin: 14px 0 0; }
+  .meta strong { color: var(--text); }
+  h2 {
+    color: var(--green);
+    font-size: 1.3rem;
+    margin: 40px 0 12px;
+    padding-top: 8px;
+  }
+  h3 { color: var(--text); font-size: 1.08rem; margin: 26px 0 8px; }
+  p { margin: 12px 0; }
+  ul { margin: 12px 0; padding-left: 22px; }
+  li { margin: 7px 0; }
+  strong { color: var(--text); }
+  a { color: var(--gold); text-decoration: none; word-break: break-word; }
+  a:hover { text-decoration: underline; }
+  code {
+    background: #ece8dd;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
+  .summary {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 8px 22px;
+    margin: 20px 0;
+  }
+  .table-scroll { overflow-x: auto; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 10px 12px; border: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--green); color: #f4f2ec; font-weight: 600; }
+  tr:nth-child(even) td { background: #faf8f3; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Hocaya Sor — Gizlilik Politikası</h1>
+  <p class="meta">
+    <strong>Son güncelleme:</strong> 16 Ağustos 2026<br>
+    <strong>Veri sorumlusu:</strong> Yasin Yıldırım / Mantra App<br>
+    <strong>İletişim:</strong> <a href="mailto:yyildirim.dev@gmail.com">yyildirim.dev@gmail.com</a>
+  </p>
+</header>
+
+<h2>Özet</h2>
+<div class="summary">
+<p>Hocaya Sor; namaz vakitleri, kıble yönü, ibadet rehberleri ve yapay zekâ destekli dinî soru-cevap sunan bir uygulamadır.</p>
+<ul>
+  <li><strong>Uygulamanın çoğu için hesap açmanız gerekmez.</strong> Namaz vakitleri, kıble, sureler, hadisler, dualar ve rehberler giriş yapmadan kullanılabilir.</li>
+  <li><strong>Yalnızca yapay zekâya soru sorarken ve verilerinizi cihazlar arası taşırken Google hesabınızla giriş istenir.</strong> O durumda da Google'dan yalnızca e-posta adresiniz, adınız ve size özel bir kullanıcı numarası alınır; telefon numaranız, kişi listeniz, e-postalarınız veya dosyalarınız <strong>istenmez</strong>.</li>
+  <li><strong>Hesabınızı ve sunucudaki tüm verilerinizi uygulama içinden kalıcı olarak silebilirsiniz</strong> (Ayarlar → Hesabım → Hesabımı sil).</li>
+  <li><strong>Reklam ağı, analitik veya çökme raporlama aracı kullanmıyoruz.</strong> Uygulamada üçüncü taraf izleme (Firebase, Analytics, Crashlytics, Sentry vb.) <strong>yoktur</strong>.</li>
+  <li><strong>Verilerinizi satmıyoruz</strong> ve pazarlama amacıyla üçüncü taraflarla paylaşmıyoruz.</li>
+  <li><strong>Giriş yapmadığınız sürece namaz takibiniz, kaza borcunuz ve kaydettiğiniz dualar cihazınızdan hiç çıkmaz.</strong> Giriş yaparsanız bu üç kalem — telefon değiştirdiğinizde kaybolmasın diye — <strong>yalnızca kendi hesabınıza</strong> yedeklenir; başka kimse erişemez, üçüncü taraflarla paylaşılmaz (bkz. 1.7).</li>
+</ul>
+</div>
+
+<hr>
+
+<h2>1. Topladığımız veriler ve nedenleri</h2>
+
+<h3>1.1 Konum</h3>
+<p><strong>Ne:</strong> Cihazınızın yaklaşık/kesin konumu (enlem–boylam).</p>
+<p><strong>Neden:</strong> Namaz vakitleri bulunduğunuz yere göre hesaplanır, kıble yönü konumdan bulunur ve "yakındaki camiler" özelliği çevrenizi arar.</p>
+<p><strong>Nereye gider:</strong></p>
+<ul>
+  <li><strong>Kendi sunucumuza</strong> (namaz vakti hesabı için).</li>
+  <li><strong>OpenStreetMap Nominatim</strong> servisine (<code>nominatim.openstreetmap.org</code>) — konumu il/ilçe adına çevirmek için. Şehri elle aradığınızda yazdığınız arama metni de buraya gider.</li>
+  <li><strong>Overpass API</strong> servisine (<code>overpass-api.de</code> ve erişilemediğinde yedek yansımaları: <code>overpass.kumi.systems</code>, <code>overpass.private.coffee</code>) — yalnızca "Camiler" ekranını açtığınızda, çevredeki ibadethaneleri listelemek için. Sonuç, tekrar açılışta hızlı olması için yalnızca cihazınızda önbelleğe alınır.</li>
+</ul>
+<p><strong>Saklama:</strong> Son konumunuz ve şehir etiketiniz <strong>yalnızca cihazınızda</strong> saklanır. Sunucularımızda konum geçmişi tutulmaz.</p>
+<p><strong>Kapatabilir misiniz:</strong> Evet. Konum iznini reddedebilir veya Ayarlar'dan şehri elle seçebilirsiniz. Konum olmadan namaz vakitleri gösterilemez.</p>
+
+<h3>1.2 Sorduğunuz sorular</h3>
+<p><strong>Ne:</strong> Yapay zekâya yönelttiğiniz soru metni ve bağlamı korumak için son iki soru-cevap turu.</p>
+<p><strong>Neden:</strong> Sorunuza kaynaklı bir yanıt üretmek için.</p>
+<p><strong>Nereye gider:</strong> Kendi sunucumuza; oradan yanıtı üreten yapay zekâ sağlayıcısına iletilir.</p>
+<p><strong>Soru metniniz sunucumuzda saklanmaz.</strong> Hizmet kalitesi ve kota takibi için tutulan kayıt yalnızca şunları içerir: kimlik, zaman, sorunun <strong>karakter uzunluğu</strong>, yanıtın önbellekten gelip gelmediği ve hangi sağlayıcının kullanıldığı. Bu kayıtlar <strong>90 gün</strong> sonra silinir.</p>
+<p><strong>Uyarı:</strong> Sorularınıza kişisel veya hassas bilgi (ad, adres, sağlık durumu, kimlik numarası) yazmamanızı öneririz; bu bilgiler yanıt üretmek için gerekli değildir.</p>
+
+<h3>1.3 Anonim cihaz kimliği</h3>
+<p><strong>Ne:</strong> Uygulama ilk açıldığında cihazınızda <strong>rastgele üretilen</strong> bir kimlik (UUID). Bu kimlik cihazınıza, telefon numaranıza veya herhangi bir hesabınıza bağlı <strong>değildir</strong> ve kimliğinizi ortaya çıkarmaz.</p>
+<p><strong>Neden:</strong> Günlük soru hakkının ve hız sınırının kişi başına takip edilebilmesi için. Bu sınırlar olmadan tek bir kullanıcı, tüm kullanıcıların ortak yapay zekâ kotasını tüketebilir.</p>
+<p><strong>Nereye gider:</strong> Kendi sunucumuza, her soru isteğiyle birlikte.</p>
+<p><strong>Sıfırlama:</strong> Uygulamayı kaldırıp yeniden kurduğunuzda yeni bir kimlik üretilir ve önceki kimliğe bağlı kayıtlarla ilişkiniz kalmaz.</p>
+
+<h3>1.4 Google hesap bilgileriniz (yalnızca giriş yaparsanız)</h3>
+<p><strong>Ne:</strong> E-posta adresiniz, adınız ve Google'ın size verdiği kalıcı kullanıcı numarası (<code>sub</code>).</p>
+<p><strong>Neden:</strong> Hesabınızı tanımak, günlük soru hakkınızı kişiye bağlamak ve verilerinizi cihaz değiştirdiğinizde taşıyabilmek için.</p>
+<p><strong>Nasıl doğrulanır:</strong> Google'ın verdiği imzalı kimlik belgesi (ID token) <strong>sunucumuzda</strong> doğrulanır. Uygulamanın beyanına güvenilmez; e-posta ve ad bilgisi doğrudan Google'ın imzaladığı belgeden okunur.</p>
+<p><strong>Ne İSTENMEZ:</strong> Kişi listeniz, e-postalarınız, takviminiz, fotoğraflarınız veya Drive dosyalarınız için izin <strong>istenmez</strong> ve bunlara erişilmez.</p>
+<p><strong>Silme:</strong> Ayarlar → Hesabım → <strong>Hesabımı sil</strong> ile hesabınız, giriş eşlemesi, oturumlarınız, sunucudaki senkron verisi, kota sayaçlarınız ve kullanım kayıtlarınız <strong>kalıcı olarak</strong> silinir. Bu işlem geri alınamaz.</p>
+
+<h3>1.5 Mikrofon</h3>
+<p><strong>Ne:</strong> Sesli soru sorduğunuzda konuşmanız.</p>
+<p><strong>Neden:</strong> Konuşmanızı metne çevirip soru olarak göndermek için.</p>
+<p><strong>Nereye gider:</strong> Konuşma tanıma <strong>cihazınızın işletim sistemi tarafından</strong> yapılır (Android'de Google konuşma tanıma hizmeti). Bu işlem cihaz üreticisinin / platformun kendi gizlilik politikasına tabidir. <strong>Ses kaydınızı biz saklamıyoruz, sunucumuza göndermiyoruz.</strong> Sunucumuza yalnızca metne çevrilmiş soru gider.</p>
+<p><strong>Kapatabilir misiniz:</strong> Evet. Mikrofon izni verilmezse yazılı sohbet çalışmaya devam eder.</p>
+
+<h3>1.6 Bildirimler</h3>
+<p>Namaz vakti bildirimleri ve ezan uyarısı için bildirim izni istenir. Bildirim içerikleri cihazınızda üretilir; bunun için sunucuya veri gönderilmez.</p>
+
+<h3>1.7 Namaz takibi, kaza borcu ve kaydettiğiniz dualar (yalnızca giriş yaparsanız)</h3>
+<p><strong>Ne:</strong> Hangi günün hangi vaktini kıldığınızı gösteren işaretler, kaza namazı borcu sayacınız ve favorilerinize eklediğiniz dualar.</p>
+<p><strong>Giriş yapmadıysanız bunlar cihazınızdan hiç çıkmaz.</strong> Aşağıdakiler yalnızca Google hesabınızla giriş yaptığınızda geçerlidir.</p>
+<p><strong>Neden:</strong> Tek vaat şu: telefonunuzu değiştirdiğinizde veya uygulamayı yeniden kurduğunuzda ibadet kaydınız kaybolmasın. Bu bir "bulut senkronu" değil, bir yedek/geri yüklemedir.</p>
+<p><strong>Nereye gider:</strong> Yalnızca <strong>kendi sunucumuza</strong> ve orada <strong>yalnızca sizin hesabınıza</strong> bağlı olarak saklanır. Üçüncü taraflarla paylaşılmaz, yapay zekâ sağlayıcısına gönderilmez, reklam veya analiz amacıyla kullanılmaz.</p>
+<p><strong>Ne zaman gönderilir:</strong> Veri değiştikten kısa süre sonra ve uygulama arka plana alınırken; cihazda da durmaya devam eder. Sunucudaki kopya cihazdaki kaydın yerini almaz, yedeğidir.</p>
+<p><strong>Silme:</strong> Uygulama içindeki "cihazdaki verilerimi sil" adımı yalnızca cihazınızdaki kopyayı siler. Sunucudaki yedeğin silinmesi için Ayarlar → Hesabım → <strong>Hesabımı sil</strong> kullanılır; bu işlem hesabınızla birlikte yedeği de kalıcı olarak kaldırır.</p>
+
+<hr>
+
+<h2>2. Yalnızca cihazınızda kalan veriler</h2>
+<p>Aşağıdakiler <strong>hiçbir sunucuya gönderilmez</strong>, yedeklenmez ve üçüncü taraflarla paylaşılmaz. Uygulamayı sildiğinizde tamamen silinirler:</p>
+<ul>
+  <li><strong>Konum tercihiniz</strong> (elle seçilen şehir veya son bilinen konum).</li>
+  <li><strong>Ayarlarınız:</strong> tema, yazı boyutu, bildirim türleri, ezan sesi, vakit dakika düzeltmeleri, ön uyarı süresi.</li>
+  <li><strong>Önbellekler:</strong> indirilen namaz vakitleri ve dini gün takvimi.</li>
+</ul>
+<p><strong>Namaz takibiniz, kaza borcunuz ve kaydettiğiniz dualar</strong> giriş yapmadığınız sürece bu listeye dahildir — cihazınızdan hiç çıkmazlar. Giriş yaptığınızda yalnızca kendi hesabınıza yedeklenirler; ayrıntısı 1.7'de.</p>
+
+<hr>
+
+<h2>3. Kullandığımız üçüncü taraf servisler</h2>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Servis</th><th>Ne için</th><th>Ne gönderilir</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Kendi sunucumuz (Railway)</td><td>Soru-cevap, namaz vakitleri, sureler, hadisler, hesap, hesaba yedekleme</td><td>Soru metni (saklanmaz), anonim kimlik, konum (yalnız vakit hesabı), giriş yaptıysanız e-posta, ad ve namaz takibi + kaza borcu + kaydedilen dualar yedeği</td></tr>
+    <tr><td>Yapay zekâ sağlayıcıları</td><td>Soru yanıtı üretmek</td><td>Soru metni ve bağlam (sunucumuz üzerinden)</td></tr>
+    <tr><td>Google Sign-In</td><td>Kimliğinizi doğrulamak</td><td>Giriş sırasında Google ile aranızda geçer; bize yalnızca imzalı kimlik belgesi ulaşır</td></tr>
+    <tr><td>Aladhan API</td><td>Hicri tarih ve dini gün takvimi</td><td>Yalnızca tarih bilgisi (konum veya kimlik <strong>gönderilmez</strong>)</td></tr>
+    <tr><td>OpenStreetMap Nominatim</td><td>Konumu şehir adına çevirmek, şehir aramak</td><td>Enlem–boylam veya aradığınız şehir adı</td></tr>
+    <tr><td>Overpass API</td><td>Yakındaki camileri listelemek</td><td>Enlem–boylam ve arama yarıçapı</td></tr>
+    <tr><td>Google Play / App Store</td><td>Uygulama dağıtımı, ileride abonelik</td><td>Mağazanın kendi politikasına tabidir</td></tr>
+  </tbody>
+</table>
+</div>
+<p>"Yol tarifi" bağlantısına dokunduğunuzda cihazınızın harita uygulaması açılır ve hedef konum o uygulamaya aktarılır; bu noktadan sonrası ilgili uygulamanın gizlilik politikasına tabidir.</p>
+
+<hr>
+
+<h2>4. Verilerin saklanma süresi</h2>
+<ul>
+  <li><strong>Cihazdaki veriler:</strong> siz silene veya uygulamayı kaldırana kadar.</li>
+  <li><strong>Sunucudaki istek kayıtları:</strong> hizmetin işletilmesi, kötüye kullanımın engellenmesi ve kota takibi için <strong>90 gün</strong> tutulur, sonra silinir. Bu kayıtlar soru metninizi <strong>içermez</strong> (yalnızca uzunluk).</li>
+  <li><strong>Hesap bilgileriniz ve hesaba alınmış yedek</strong> (namaz takibi, kaza borcu, kaydedilen dualar): hesabınızı silene kadar. Sildiğinizde tüm sunucu verileriniz anında ve kalıcı olarak kaldırılır.</li>
+  <li><strong>Günlük kota sayaçları:</strong> her gün Türkiye saatiyle gece yarısı sıfırlanır.</li>
+</ul>
+
+<hr>
+
+<h2>5. Haklarınız</h2>
+<p>Cihazınızdaki tüm verileri uygulama içinden silebilirsiniz:</p>
+<ul>
+  <li><strong>Namaz takibi ve kaza sayacı:</strong> Namaz Takibi ekranı → "Tüm verileri sil".</li>
+  <li><strong>Kaydedilenler:</strong> Kaydedilenler ekranından tek tek çıkarılabilir.</li>
+  <li><strong>Tümü:</strong> Uygulamayı kaldırmak cihazdaki tüm verileri siler.</li>
+</ul>
+<p>Bu adımlar <strong>cihazdaki</strong> kopyayı siler. Giriş yaptıysanız hesabınıza alınmış yedek bunlarla kaldırılmaz; onun için aşağıdaki hesap silme adımı kullanılır.</p>
+<p><strong>Giriş yaptıysanız</strong> sunucudaki tüm verilerinizi kendiniz silebilirsiniz: Ayarlar → Hesabım → <strong>Hesabımı sil</strong>. Talep etmenize gerek yoktur, işlem anındadır. Uygulamayı yükleyemiyorsanız veya silme işleminde sorun yaşarsanız <a href="mailto:yyildirim.dev@gmail.com">yyildirim.dev@gmail.com</a> adresine yazarak hesabınızın silinmesini isteyebilirsiniz.</p>
+<p><strong>Giriş yapmadan</strong> kullandıysanız, anonim kimliğinize bağlı kayıtların silinmesini talep etmek için <a href="mailto:yyildirim.dev@gmail.com">yyildirim.dev@gmail.com</a> adresine yazabilirsiniz. Kimliğiniz anonim olduğu için talebinizle birlikte uygulamadaki kimlik değerini iletmeniz gerekir (Ayarlar → Gizlilik ekranından görüntülenebilir).</p>
+
+<hr>
+
+<h2>6. Çocukların gizliliği</h2>
+<p>Uygulama genel kitleye yöneliktir ve çocuklardan bilerek kişisel veri toplamaz.</p>
+
+<hr>
+
+<h2>7. Değişiklikler</h2>
+<p>Bu politika değiştiğinde güncel sürüm <a href="https://yasin-yildirim.github.io/hocayasor-gizlilik/">https://yasin-yildirim.github.io/hocayasor-gizlilik/</a> adresinde yayımlanır ve "Son güncelleme" tarihi değiştirilir.</p>
+
+<footer>
+  Hocaya Sor · © 2026 Yasin Yıldırım / Mantra App
+</footer>
+</div>
+</body>
+</html>
